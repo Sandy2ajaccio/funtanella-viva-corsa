@@ -176,6 +176,75 @@
       background: #94631e;
     }
 
+    .paiements {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+      max-width: 760px;
+      margin: 35px auto 0;
+    }
+
+    .carte-paiement {
+      background: var(--marine);
+      color: white;
+      border-radius: 10px;
+      padding: 28px 22px;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .carte-paiement h3 {
+      color: #e3b866;
+      margin: 0 0 10px;
+      font-size: 22px;
+    }
+
+    .carte-paiement p {
+      margin: 0 0 14px;
+      font-size: 15px;
+    }
+
+    .carte-paiement .montant {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 18px;
+    }
+
+    .carte-paiement .bouton {
+      display: block;
+      margin-top: 0;
+      background: #e3b866;
+      color: var(--marine);
+    }
+
+    .carte-paiement .bouton:hover {
+      background: #f0c978;
+    }
+
+    .secure {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      margin-top: 16px;
+      opacity: .8;
+    }
+
+    .hero-boutons .bouton {
+      margin: 22px 6px 0;
+    }
+
+    .bouton-contour {
+      background: transparent;
+      color: var(--marine);
+      border: 2px solid var(--or);
+      padding: 10px 23px;
+    }
+
+    .bouton-contour:hover {
+      background: var(--or);
+      color: white;
+    }
+
     footer {
       background: #061c34;
       color: white;
@@ -213,7 +282,7 @@
     <a href="#association">L'association</a>
     <a href="#missions">Nos missions</a>
     <a href="#actions">Nos actions</a>
-    <a href="#adhesion">Adhésion</a>
+    <a href="#adhesion">Adhésion et dons</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
@@ -243,6 +312,11 @@
       Une association au service de la foi,
       du patrimoine chrétien et de la solidarité en Corse.
     </p>
+
+    <div class="hero-boutons">
+      <a class="bouton" href="https://buy.stripe.com/cNi4gz65Uc0K8eJ4m814400" target="_blank" rel="noopener">J'adhère – 10 € / an</a>
+      <a class="bouton bouton-contour" href="https://buy.stripe.com/eVqcN51PEfcWamR05S14401" target="_blank" rel="noopener">Faire un don</a>
+    </div>
 
   </div>
 
@@ -324,7 +398,7 @@
 
   <section id="adhesion" class="centre">
 
-    <h2>Rejoindre l'association</h2>
+    <h2>Rejoindre et soutenir l'association</h2>
     <div class="trait"></div>
 
     <p>
@@ -336,6 +410,22 @@
       Les modalités d'adhésion et les prochaines
       permanences seront communiquées par l'association.
     </p>
+
+    <div class="paiements">
+      <div class="carte-paiement">
+        <h3>Devenir adhérent</h3>
+        <p>Rejoignez Funtanella Viva Corsa et participez à nos projets.</p>
+        <div class="montant">10 € / an</div>
+        <a class="bouton" href="https://buy.stripe.com/cNi4gz65Uc0K8eJ4m814400" target="_blank" rel="noopener">J'adhère à l'association</a>
+      </div>
+      <div class="carte-paiement">
+        <h3>Soutenir nos actions</h3>
+        <p>Chaque geste compte. Ensemble, faisons grandir la solidarité.</p>
+        <div class="montant">Montant libre</div>
+        <a class="bouton" href="https://buy.stripe.com/eVqcN51PEfcWamR05S14401" target="_blank" rel="noopener">Je fais un don</a>
+      </div>
+    </div>
+    <p class="secure">🔒 Paiement sécurisé par Stripe</p>
 
     <a class="bouton" href="#contact">
       Nous contacter
